@@ -1,7 +1,7 @@
 marks = {
     "Shrasti": 80,
     "Kamini": 90,
-    "Aditya": 89
+    "Aditya": 99
 }
 
 marks.update({"Aditya": 80})
