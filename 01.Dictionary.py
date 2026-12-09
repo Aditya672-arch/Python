@@ -2,7 +2,7 @@
 marks = {
     "Shrasti": 80,
     "Kamini": 90,
-    "Aditya": 20
+    "Aditya":  20
 }
 
 print(marks, type(marks)) 
